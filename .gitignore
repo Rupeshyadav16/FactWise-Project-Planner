@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+db/*.json
+db/*.tmp
+out/*
+!out/.gitkeep
+db.sqlite3
+.pytest_cache/
